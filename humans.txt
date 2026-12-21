@@ -1,0 +1,9 @@
+/* TEAM */
+Business: Soma Gas Service (The Soma Gas Engineer Team)
+Contact: +91 97991 66460
+Location: Goregaon West, Mumbai, India
+
+/* SITE */
+Last update: 2026-12-21
+Language: English (India)
+Standards: HTML5, CSS3, schema.org JSON-LD

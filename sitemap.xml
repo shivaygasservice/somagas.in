@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://somagas.in/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>1.0</priority>
+    <image:image><image:loc>https://somagas.in/images/gas-hob-repair-mumbai.jpg</image:loc><image:title>Gas hob repair: ignition, low flame, no flame and leakage</image:title><image:caption>Soma Gas Service technician fixing the burner of a black glass-top gas hob with a screwdriver, blue flame lit, in a Mumbai repair workshop</image:caption></image:image>
+    <image:image><image:loc>https://somagas.in/images/gas-pipeline-repair-installation-mumbai.jpg</image:loc><image:title>Gas pipeline repair and installation</image:title><image:caption>Gas service engineer tightening a joint on a yellow PNG kitchen gas pipeline with a pipe wrench, next to the gas meter in a Mumbai home</image:caption></image:image>
+    <image:image><image:loc>https://somagas.in/images/gas-stove-cleaning-service-mumbai.jpg</image:loc><image:title>Gas stove cleaning and servicing</image:title><image:caption>Four-burner black glass gas stove being cleaned with spray and a blue microfibre cloth, pan supports removed for deep cleaning</image:caption></image:image>
+    <image:image><image:loc>https://somagas.in/images/gas-pipeline-leak-checking-mumbai.jpg</image:loc><image:title>Gas pipeline leak checking</image:title><image:caption>Technician spraying soap solution on a kitchen gas pipeline valve to check for leaks, bubbles showing the test, gas stove in the background</image:caption></image:image>
+  </url>
+  <url>
+    <loc>https://somagas.in/llms.txt</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://somagas.in/privacy.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.2</priority>
+  </url>
+</urlset>
